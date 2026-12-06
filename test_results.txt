@@ -1,0 +1,17 @@
+test_bad_width (test_csv_audit.Tests.test_bad_width) ... ok
+test_bom (test_csv_audit.Tests.test_bom) ... ok
+test_conflict (test_csv_audit.Tests.test_conflict) ... ok
+test_duplicate_header (test_csv_audit.Tests.test_duplicate_header) ... ok
+test_duplicates (test_csv_audit.Tests.test_duplicates) ... ok
+test_empty_data (test_csv_audit.Tests.test_empty_data) ... ok
+test_formula (test_csv_audit.Tests.test_formula) ... ok
+test_missing (test_csv_audit.Tests.test_missing) ... ok
+test_no_trim_default (test_csv_audit.Tests.test_no_trim_default) ... ok
+test_quoted (test_csv_audit.Tests.test_quoted) ... ok
+test_trim (test_csv_audit.Tests.test_trim) ... ok
+test_unknown_key (test_csv_audit.Tests.test_unknown_key) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.021s
+
+OK
